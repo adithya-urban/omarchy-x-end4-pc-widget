@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "adithya.widget-studio",
+  "name": "Widget Studio",
+  "version": "1.0.0",
+  "author": "adithya",
+  "description": "Desktop canvas widgets, floating utility overlays, and an interactive widget picker adapted from end4-pC",
+  "kinds": [
+    "service",
+    "overlay",
+    "bar-widget"
+  ],
+  "entryPoints": {
+    "service": "Service.qml",
+    "overlay": "StudioOverlay.qml",
+    "barWidget": "BarWidget.qml"
+  },
+  "barWidget": {
+    "displayName": "Widget Studio",
+    "description": "Open the Widget Studio picker",
+    "category": "Tools",
+    "allowMultiple": false,
+    "defaultSection": "right"
+  }
+}
